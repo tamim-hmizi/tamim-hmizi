@@ -16,7 +16,7 @@
 
 ## About me
 
-I'm a software engineer who ships products **and the cloud they run on**. I'm a **Full Stack Engineer at [Bassetti Group](https://www.bassetti-group.com/)** on TEEXMA, and the **founder of [Axynoxia](https://www.axynoxia.com)**, where I have delivered **8 client projects and 7 products** from scoping to production.
+I'm a software engineer who ships products **and the cloud they run on**. I'm a **Full Stack Engineer at [Bassetti Group](https://www.bassetti-group.com/)** on TEEXMA, and the **founder of [Axynoxia](https://www.axynoxia.com)**, where I have delivered **8 client projects** from scoping to production, and where I build **AxyCore**, our multi-tenant operations platform.
 
 I build web and mobile applications, run them on Azure, AWS and Kubernetes, automate their delivery with Terraform, Ansible and CI/CD, and add LLM features where they save real time. My work includes automated testing, CI and security scanning.
 
@@ -51,7 +51,8 @@ Also: Azure Stack Hub, AKS, AWS EKS and IAM, OpenStack, Helm, SonarQube, Trivy, 
 
 **Founder & Software Engineer · [Axynoxia](https://www.axynoxia.com)** · Jan 2026 to present · Self-employed
 - Lead a software engineering team delivering fixed-scope client projects, from scoping and architecture to cloud provisioning, CI/CD and production operations.
-- Client work from mobile apps to ticketing, e-commerce and real estate platforms, plus ERP, Energie, GymOS, Tickets, CRM Leasing, Invoice and the company site. Self-hosted products run behind a shared Caddy edge proxy; Energie uses simulated data.
+- Client work from mobile apps to ticketing, e-commerce and real estate platforms.
+- Build AxyCore, a multi-tenant operations platform in Go, PostgreSQL, React 19 and React Native, with row-level security, RBAC and audit logs, one isolated installation per client on hardened servers behind Caddy and Cloudflare Tunnel.
 
 **Infrastructure Consultant · [RFC](https://rfc.com.tn) (Microsoft Gold CSP Partner)** · Oct 2025 to Apr 2026 · Ariana
 - Hybrid cloud combining Azure Stack Hub and Azure, sovereign cloud and data residency, Fortinet SD-WAN and Cisco networking.
@@ -87,10 +88,9 @@ Ticket shop for FIFA World Cup 2026 public viewing events in Wolfsburg, with sig
 <sub>Next.js 14 · tRPC · Prisma · Stripe · Mollie · PayPal</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://erp.products.axynoxia.com"><img src="https://tamim-hmizi.github.io/Portfolio/projects/axynoxia-erp.webp" alt="Axynoxia ERP homepage" /></a>
-<h3><a href="https://erp.products.axynoxia.com">Axynoxia ERP</a></h3>
-Modular ERP for operations, finance, inventory and reporting, deployed per client with MFA and role-based access.<br /><br />
-<sub>NestJS · Prisma · PostgreSQL · Redis · Traefik</sub>
+<h3>AxyCore</h3>
+Multi-tenant operations platform: production, stock, purchasing, deliveries, food safety and invoicing, with web and mobile apps and one isolated installation per client.<br /><br />
+<sub>Go · PostgreSQL · React 19 · React Native · Docker</sub>
 </td>
 </tr>
 </table>
@@ -114,27 +114,11 @@ Each featured project has a short case study (problem, role, approach, result) o
 </details>
 
 <details>
-<summary><b>Axynoxia products (7)</b></summary>
-
-| Product | What it is | Stack |
-|---|---|---|
-| **[Axynoxia Energie](https://energie.products.axynoxia.com)** | EMS and SCADA/HMI demonstration for hybrid solar and battery plants, using simulated data. | TypeScript, React |
-| **[Axynoxia GymOS](https://gymos.products.axynoxia.com)** | Multi-tenant gym management SaaS with member portal and kiosk. | Next.js, TypeScript |
-| **[Axynoxia Tickets](https://tickets.products.axynoxia.com)** | Event ticketing with QR entry control and Konnect payment. | React, TypeScript, Docker |
-| **[Axynoxia CRM Leasing](https://crm-leasing.products.axynoxia.com)** | CRM and lease contracts with IFRS 16 calculations and Arabic RTL. | MERN |
-| **[Axynoxia Invoice](https://invoice.products.axynoxia.com)** | Multi-currency invoicing with 2FA and PDF/Excel export. | React, Express, MongoDB |
-| **[Axynoxia Website](https://www.axynoxia.com)** | Company site with 3D visuals and a blog. | Astro, React, Three.js, Cloudflare Workers |
-| **Axynoxia ERP** | See featured projects. | |
-
-</details>
-
-<details>
-<summary><b>Cloud, DevOps and other work (8)</b></summary>
+<summary><b>Cloud, DevOps and other work (7)</b></summary>
 
 | Project | What it is | Stack |
 |---|---|---|
 | **Enterprise Monitoring Platform** (RFC) | Azure Stack Hub monitoring for 2 datacenters with dashboards and alerts. | Python, Prometheus, Grafana, Docker |
-| **Axynoxia Edge Proxy** | Shared reverse proxy and TLS for every Axynoxia project on one VPS. | Caddy, Docker Compose |
 | **DevOps CI/CD Hub** (ESPRIT) | Pipelines for Angular and Spring Boot microservices. | Jenkins, SonarQube, Trivy, Nexus |
 | **OpenStack Private Cloud Lab** (ESPRIT) | Multi-node private cloud with networking, storage and HA. | OpenStack |
 | **[MERN E-commerce](https://github.com/tamim-hmizi/EcommerceShop-Frontend)** | Storefront and API in monolithic and microservice variants, used to validate QuickOps. | React, Redux, Express, MongoDB |
