@@ -1,143 +1,49 @@
 <div align="center">
 
-<a href="https://tamim-hmizi.github.io/Portfolio/"><img src="assets/banner.svg" alt="Tamim Hmizi, Software Engineer, Cloud, DevOps and AI. I build software and the cloud it runs on." width="100%" /></a>
+<a href="https://tamim-hmizi.github.io/Portfolio/"><img src="assets/banner.svg" alt="Tamim Hmizi, Software Engineer, Full Stack, Cloud and DevOps. Full Stack and DevOps Engineer at Bassetti Group and founder of Axynoxia." width="100%" /></a>
 
 <br />
 
 <a href="https://tamim-hmizi.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-eab308?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/tamimhmizi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/tamimhmizi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:tamimhmizi@icloud.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=icloud&logoColor=white" alt="Email" /></a>
 <a href="https://www.axynoxia.com"><img src="https://img.shields.io/badge/Axynoxia-111827?style=for-the-badge&logo=rocket&logoColor=eab308" alt="Axynoxia" /></a>
-<a href="https://calendly.com/axynoxia/axynoxia-discovery-call"><img src="https://img.shields.io/badge/Book_a_call-111827?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call" /></a>
 
 <a href="https://tamim-hmizi.github.io/Portfolio/resume-en.pdf"><b>English resume</b></a> · <a href="https://tamim-hmizi.github.io/Portfolio/cv-fr.pdf"><b>CV français</b></a>
 
 </div>
 
-## About me
-
-I'm a software engineer who ships products **and the cloud they run on**. I'm a **Full Stack Engineer at [Bassetti Group](https://www.bassetti-group.com/)** on TEEXMA, and the **founder of [Axynoxia](https://www.axynoxia.com)**, where I have delivered **8 client projects** from scoping to production, and where I build **AxyCore**, our multi-tenant operations platform.
-
-I build web and mobile applications, run them on Azure, AWS and Kubernetes, automate their delivery with Terraform, Ansible and CI/CD, and add LLM features where they save real time. My work includes automated testing, CI and security scanning.
-
-**What I do**
-
-- **Full stack engineering:** web and mobile apps with React, Next.js, Angular, Flutter, Node.js, NestJS and .NET.
-- **Cloud and DevOps:** Azure, AWS and Kubernetes, with Terraform, Ansible, CI/CD and Prometheus/Grafana monitoring.
-- **AI and automation:** LLM features and workflow automation where they save real time.
-- **Delivery end to end:** from scoping and architecture to production, monitoring and support.
-
-## Tech stack
-
-**Cloud and DevOps**
-
-<a href="#tech-stack"><img src="https://skillicons.dev/icons?i=azure,aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,prometheus,grafana,linux&perline=15" alt="Azure, AWS, GCP, Cloudflare, Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI, Prometheus, Grafana, Linux" /></a>
-
-**Languages and frameworks**
-
-<a href="#tech-stack"><img src="https://skillicons.dev/icons?i=ts,js,python,cs,java,php,react,nextjs,angular,astro,flutter,nodejs,nestjs,express,fastapi&perline=15" alt="TypeScript, JavaScript, Python, C#, Java, PHP, React, Next.js, Angular, Astro, Flutter, Node.js, NestJS, Express, FastAPI" /></a>
-
-**Data and tools**
-
-<a href="#tech-stack"><img src="https://skillicons.dev/icons?i=dotnet,spring,symfony,postgres,mongodb,redis,prisma,firebase,tailwind,threejs,git,github,postman,figma&perline=15" alt=".NET, Spring Boot, Symfony, PostgreSQL, MongoDB, Redis, Prisma, Firebase, Tailwind CSS, Three.js, Git, GitHub, Postman, Figma" /></a>
-
-Also: Azure Stack Hub, AKS, AWS EKS and IAM, OpenStack, Helm, SonarQube, Trivy, Nexus, Traefik, Caddy, ELK, Commvault, Fortinet, Shopify, Stripe and LLM integration.
+I take products from first line of code to production: backends, frontends, and automated delivery on Azure, AWS and Kubernetes. Full Stack & DevOps Engineer at Bassetti Group and founder of [Axynoxia](https://www.axynoxia.com), with 8 client projects delivered.
 
 ## Experience
 
-**Full Stack Engineer · [Bassetti Group](https://www.bassetti-group.com/) (TEEXMA)** · Apr 2026 to present · Tunis
-- Enterprise applications for technical and scientific data management with .NET, Angular and JavaScript, used across aerospace, energy, automotive, chemicals and pharmaceuticals.
-- Delphi core modules, Docker workloads and delivery automation, including Jenkins and Terraform CI.
+| Role | Company | Period |
+| --- | --- | --- |
+| **Full Stack & DevOps Engineer** | [Bassetti Group](https://www.bassetti-group.com/) (TEEXMA) | Apr 2026 to Present |
+| **Founder** | [Axynoxia](https://www.axynoxia.com) | Jan 2026 to Present |
+| **Infrastructure Consultant** | RFC (Microsoft Gold CSP Partner) | Oct 2025 to Apr 2026 |
+| **DevOps Platform Engineer** (Final Year Project) | RFC | Feb 2025 to Aug 2025 |
+| **Cloud & Full Stack Engineer Intern** | RFC | Jul 2024 to Aug 2024 |
 
-**Founder & Software Engineer · [Axynoxia](https://www.axynoxia.com)** · Jan 2026 to present · Self-employed
-- Lead a software engineering team delivering fixed-scope client projects, from scoping and architecture to cloud provisioning, CI/CD and production operations.
-- Client work from mobile apps to ticketing, e-commerce and real estate platforms.
-- Build AxyCore, a multi-tenant operations platform in Go, PostgreSQL, React 19 and React Native, with row-level security, RBAC and audit logs, one isolated installation per client on hardened servers behind Caddy and Cloudflare Tunnel.
+## Projects
 
-**Infrastructure Consultant · [RFC](https://rfc.com.tn) (Microsoft Gold CSP Partner)** · Oct 2025 to Apr 2026 · Ariana
-- Hybrid cloud combining Azure Stack Hub and Azure, sovereign cloud and data residency, Fortinet SD-WAN and Cisco networking.
-- Prometheus and Grafana monitoring for 2 Azure Stack Hub datacenters at 15-second resolution; Commvault backups with restore validation; workshops on cloud security and Microsoft 365 governance.
+* **[bmoovd Ticketing](https://bmoovd-shop.com)**: FIFA World Cup 2026 ticket shop with Stripe, Mollie and PayPal, and signed QR tickets. Next.js, Prisma, MongoDB.
+* **bmoovd app** ([App Store](https://apps.apple.com/de/app/bmoovd/id6736364332), [Google Play](https://play.google.com/store/apps/details?id=com.bmoovd.app)): table reservations and live scores. Flutter, Firebase.
+* **[QuickOps](https://github.com/tamim-hmizi/QuickOps-Frontend)**: an LLM reads a Git repository, recommends VM or Kubernetes, and automates the deployment. React, Express, FastAPI, Terraform, Ansible, Jenkins, AKS.
+* **[AxyCore](https://www.axynoxia.com/#axycore)**: multi-tenant operations platform with row-level security and audit logs. Go, PostgreSQL, React, React Native.
 
-**DevOps Platform Engineer (Final Year Project) · RFC** · Feb 2025 to Aug 2025
-- Built QuickOps, a DevOps as a Service platform where an LLM analyzes a repository and recommends VM or Kubernetes deployment, then Terraform, Ansible, AKS and Jenkins deliver it. Validated both VM and Kubernetes paths on 2 MERN applications.
+**More live client work:** [Confortex](https://confortex.shop), [Vie Sublime](https://www.viesublime.tn), [Digiqora Media](https://digiqora-media.pages.dev), [Habiter Mieux](https://habiter-mieux.info/).
 
-<details>
-<summary><b>Earlier roles</b></summary>
+[Projects with images](https://tamim-hmizi.github.io/Portfolio/#projects)
 
-- **Cloud & Full Stack Engineer Intern · RFC** (Jul to Aug 2024): intern management app on AWS EKS with Jenkins, Terraform, GitHub Actions, IAM and Prometheus/Grafana.
-- **Web Developer Intern · ESPRIT** (Jul to Aug 2023): Python scraping and recommendation platform for online courses.
-- **Network Engineer Intern · Tunisie Telecom C-NOC** (Aug to Sep 2021): B2B link monitoring and routing incidents.
+## Skills
 
-</details>
+* **Programming languages:** TypeScript, JavaScript, Python, C#, Java, PHP, Go, Delphi, SQL, Bash, PowerShell
+* **Backend and frontend:** .NET, Spring Boot, Symfony, Laravel, Node.js, NestJS, FastAPI, Django, Angular, React, Next.js, React Native, Flutter
+* **Databases:** PostgreSQL, Microsoft SQL Server, MySQL, Oracle, MongoDB, Redis, Firebase
+* **Cloud and DevOps:** Azure, AWS, Google Cloud, OpenStack, Docker, Kubernetes, Helm, Terraform, Ansible, Azure DevOps, Jenkins, GitHub Actions, Datadog, Prometheus, Grafana
+* **AI:** LLM integration, AI automation, Ollama, Claude, ChatGPT, Gemini, Copilot, Cursor
 
-## Featured projects
+## Education
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/tamim-hmizi/QuickOps-Frontend"><img src="https://tamim-hmizi.github.io/Portfolio/projects/quickops.svg" alt="QuickOps architecture diagram" /></a>
-<h3><a href="https://github.com/tamim-hmizi/QuickOps-Frontend">QuickOps</a></h3>
-DevOps as a Service: an LLM analyzes a repository, recommends VM or Kubernetes, then Terraform, Ansible, AKS and Jenkins deploy and monitor it.<br /><br />
-<a href="https://github.com/tamim-hmizi/QuickOps-AI">AI</a> · <a href="https://github.com/tamim-hmizi/QuickOps-Backend">API</a> · <a href="https://github.com/tamim-hmizi/QuickOps-IAC">IaC</a> · <a href="https://github.com/tamim-hmizi/QuickOps-CAC">CaC</a><br />
-<sub>React · FastAPI · Express · Terraform · Ansible · Jenkins · AKS</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bmoovd-shop.com"><img src="https://tamim-hmizi.github.io/Portfolio/projects/bmoovd-ticketing.webp" alt="bmoovd Ticketing homepage" /></a>
-<h3><a href="https://bmoovd-shop.com">bmoovd Ticketing</a></h3>
-Ticket shop for FIFA World Cup 2026 public viewing events in Wolfsburg, with signed QR tickets and camera check-in at the door.<br /><br />
-<sub>Next.js 14 · tRPC · Prisma · Stripe · Mollie · PayPal</sub>
-</td>
-<td width="33%" valign="top">
-<h3>AxyCore</h3>
-Multi-tenant operations platform: production, stock, purchasing, deliveries, food safety and invoicing, with web and mobile apps and one isolated installation per client.<br /><br />
-<sub>Go · PostgreSQL · React 19 · React Native · Docker</sub>
-</td>
-</tr>
-</table>
-
-Each featured project has a short case study (problem, role, approach, result) on the [portfolio](https://tamim-hmizi.github.io/Portfolio/#projects).
-
-<details>
-<summary><b>Client work (8)</b></summary>
-
-| Project | What it is | Stack |
-|---|---|---|
-| **bmoovd** ([App Store](https://apps.apple.com/de/app/bmoovd/id6736364332) · [Google Play](https://play.google.com/store/apps/details?id=com.bmoovd.app)) | Sports bar app: programme, table reservations and live scores. | Flutter, Firebase, Stripe |
-| **[Roehrdanz Immobilien](https://rimmobilien-test.de/)** (preview) | Bilingual real estate platform with listings, filters and agent enquiries. | React, Express, MongoDB |
-| **[Habiter Mieux](https://habiter-mieux.info/)** | Solar lead generation site with a qualification funnel. | React |
-| **[Confortex](https://confortex.shop/)** | Custom Shopify theme for a bedding brand. | Shopify |
-| **[Vie Sublime](https://www.viesublime.tn/)** | Custom Shopify theme for a furniture brand. | Shopify |
-| **[Digiqora Media](https://digiqora-media.pages.dev)** | Content agency site, fast on mobile with click-to-load video. | Astro, Tailwind, GSAP, Cloudflare Pages |
-| **OMHY Entertainment** | Media platform for artists, albums, casting and news. | React, Express, MongoDB, Jenkins |
-| **bmoovd Ticketing** | See featured projects. | |
-
-</details>
-
-<details>
-<summary><b>Cloud, DevOps and other work (7)</b></summary>
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Enterprise Monitoring Platform** (RFC) | Azure Stack Hub monitoring for 2 datacenters with dashboards and alerts. | Python, Prometheus, Grafana, Docker |
-| **DevOps CI/CD Hub** (ESPRIT) | Pipelines for Angular and Spring Boot microservices. | Jenkins, SonarQube, Trivy, Nexus |
-| **OpenStack Private Cloud Lab** (ESPRIT) | Multi-node private cloud with networking, storage and HA. | OpenStack |
-| **[MERN E-commerce](https://github.com/tamim-hmizi/EcommerceShop-Frontend)** | Storefront and API in monolithic and microservice variants, used to validate QuickOps. | React, Redux, Express, MongoDB |
-| **New Journey** | Immigration consulting application. | Symfony 7, PHP, Docker Compose |
-| **Espro** (ESPRIT) | Teacher management system. | Angular, Spring Boot |
-| **Bon Livraison** | Delivery note management. | React, Express |
-
-</details>
-
-## Education and languages
-
-**Software Engineering Degree, ESPRIT** (2020 to 2025): specialization in Cloud Architecture and DevOps (ArcTIC).
-
-Arabic (native) · English (C1) · French (B2)
-
-<div align="center">
-
-<br />
-
-**Have something to build, scale or fix?** [Email me](mailto:tamimhmizi@icloud.com) or [book a call](https://calendly.com/axynoxia/axynoxia-discovery-call).
-
-</div>
+Software Engineering Degree, ESPRIT, 2020 to 2025, specialized in Cloud Architecture and DevOps (ArcTIC). English (C1), French (B2), Arabic (native).
